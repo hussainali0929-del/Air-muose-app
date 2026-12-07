@@ -14,7 +14,7 @@ object YouTubeIds {
                 h.contains("youtube.com") && listOf("/shorts/", "/embed/", "/live/").any { u.path?.startsWith(it) == true } -> u.pathSegments.getOrNull(1)
                 else -> null
             }
-            id?.takeIf { it.matches(Regex("^[A-Za-z0-9_-]{11}$") }
+            id?.takeIf { it.matches(Regex("^[A-Za-z0-9_-]{11}$")) }
         } catch (_: Exception) { null }
     }
 }
